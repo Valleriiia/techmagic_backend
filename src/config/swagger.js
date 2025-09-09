@@ -25,7 +25,7 @@ const swaggerOptions = {
     },
     security: [{ bearerAuth: [] }]
   },
-  apis: ["./routes/*.js"], 
+  apis: [__dirname + "/../routes/*.js"], 
 };
 
 const swaggerDocs = swaggerJsDoc(swaggerOptions);
